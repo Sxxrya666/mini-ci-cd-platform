@@ -20,7 +20,7 @@ from typing import Any
 from .reporting import write_reports
 
 ROOT = Path(__file__).resolve().parents[1]
-DATA_DIR = Path(os.environ.get("MINICI_DATA", ROOT / "data")).resolve()
+DATA_DIR = Path(os.environ.get("MINICI_DATA", Path.home() / ".minici-data")).resolve()
 
 
 def utc_now() -> str:

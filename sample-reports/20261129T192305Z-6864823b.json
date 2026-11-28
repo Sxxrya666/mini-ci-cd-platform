@@ -1,0 +1,120 @@
+{
+  "artifacts": [
+    {
+      "download_url": "/artifacts/simple-flask-api-container-1.0.0-aaa81eaf8273-20261129T192305Z-6864823b.tar.gz",
+      "name": "simple-flask-api-container-1.0.0-aaa81eaf8273-20261129T192305Z-6864823b.tar.gz",
+      "run_id": "20261129T192305Z-6864823b",
+      "sha256": "1d20dc695ecece98ee414e3d0aadedf87c62a3fb02d93d6baa7be07f34f2e1a8",
+      "size_bytes": 62029,
+      "version": "1.0.0"
+    }
+  ],
+  "branch": "main",
+  "commit_author": "Pamela Fox",
+  "commit_message": "Merge pull request #29 from pamelafox/dependabot/pip/flask-3.1.2",
+  "commit_sha": "aaa81eaf827371d68f09051ffbc4d243d6844590",
+  "environment": {
+    "docker": "Docker version 29.9.2, build a82e528",
+    "git": "git version 2.43.0",
+    "python": "Python 3.14.2",
+    "ruff": "ruff 0.17.6"
+  },
+  "errors": [],
+  "image": {
+    "digests": {
+      "sha-aaa81eaf827371d68f09051ffbc4d243d6844590": "sha256:b6108856ac3d44c2bf4f17dc163963c561e0c3b56a1ebafaaae365e1abe6353f",
+      "v1.0.0-aaa81eaf8273": "sha256:b6108856ac3d44c2bf4f17dc163963c561e0c3b56a1ebafaaae365e1abe6353f"
+    },
+    "name": "localhost:5000/simple-flask-api-container",
+    "publish_actions": [
+      "sha-aaa81eaf827371d68f09051ffbc4d243d6844590",
+      "v1.0.0-aaa81eaf8273"
+    ],
+    "size_bytes": 1626605901,
+    "tags": [
+      "sha-aaa81eaf827371d68f09051ffbc4d243d6844590",
+      "v1.0.0-aaa81eaf8273"
+    ]
+  },
+  "language": "python",
+  "lint": {
+    "errors": 0,
+    "issues": [],
+    "output": "warning: The top-level linter settings are deprecated in favour of their counterparts in the `lint` section. Please update the following options in `src/pyproject.toml`:\n  - 'select' -> 'lint.select'\n[]",
+    "tool": "Ruff",
+    "warnings": 0
+  },
+  "lint_policy": "warn",
+  "overall_status": "passed",
+  "repo": "simple-flask-api-container",
+  "repo_url": "https://github.com/pamelafox/simple-flask-api-container.git",
+  "requested_ref": "main",
+  "run_id": "20261129T192305Z-6864823b",
+  "stages": [
+    {
+      "details": "",
+      "duration_seconds": 4.727,
+      "ended_at": "2026-11-29T19:23:10+00:00",
+      "name": "checkout",
+      "started_at": "2026-11-29T19:23:05+00:00",
+      "status": "passed"
+    },
+    {
+      "details": "",
+      "duration_seconds": 43.783,
+      "ended_at": "2026-11-29T19:23:56+00:00",
+      "name": "lint",
+      "started_at": "2026-11-29T19:23:10+00:00",
+      "status": "passed"
+    },
+    {
+      "details": "",
+      "duration_seconds": 1.482,
+      "ended_at": "2026-11-29T19:23:58+00:00",
+      "name": "test",
+      "started_at": "2026-11-29T19:23:56+00:00",
+      "status": "passed"
+    },
+    {
+      "details": "",
+      "duration_seconds": 0.212,
+      "ended_at": "2026-11-29T19:23:58+00:00",
+      "name": "build",
+      "started_at": "2026-11-29T19:23:58+00:00",
+      "status": "passed"
+    },
+    {
+      "details": "",
+      "duration_seconds": 0.177,
+      "ended_at": "2026-11-29T19:23:58+00:00",
+      "name": "package",
+      "started_at": "2026-11-29T19:23:58+00:00",
+      "status": "passed"
+    },
+    {
+      "details": "",
+      "duration_seconds": 93.576,
+      "ended_at": "2026-11-29T19:25:34+00:00",
+      "name": "publish",
+      "started_at": "2026-11-29T19:23:58+00:00",
+      "status": "passed"
+    },
+    {
+      "details": "",
+      "duration_seconds": 0.073,
+      "ended_at": "2026-11-29T19:25:35+00:00",
+      "name": "report",
+      "started_at": "2026-11-29T19:25:35+00:00",
+      "status": "passed"
+    }
+  ],
+  "tests": {
+    "failed": 0,
+    "output": "...                                                                      [100%]\n3 passed in 0.33s\n",
+    "passed": 3,
+    "run": 3,
+    "skipped": 0
+  },
+  "total_duration_seconds": 144.661,
+  "triggered_at": "2026-11-29T19:23:05+00:00"
+}

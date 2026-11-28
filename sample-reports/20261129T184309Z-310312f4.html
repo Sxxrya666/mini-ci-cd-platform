@@ -1,0 +1,48 @@
+<!doctype html><html><head><meta charset='utf-8'><title>Run 20261129T184309Z-310312f4</title><style>body{font:15px system-ui;max-width:1100px;margin:32px auto;padding:0 20px;color:#18212b}table{border-collapse:collapse;width:100%;margin:12px 0 26px}td,th{border:1px solid #d6dce2;padding:9px;text-align:left;vertical-align:top}th{background:#f2f5f8}.passed{color:#147d39}.failed{color:#b42318}.skipped{color:#737373}code{overflow-wrap:anywhere}</style></head><body>
+<h1>Pipeline report</h1><h2 class='failed'>Overall: FAILED</h2>
+<h3>Run metadata</h3><table><tbody>
+<tr><th>Run ID</th><td>20261129T184309Z-310312f4</td></tr><tr><th>Triggered</th><td>2026-11-29T18:43:09+00:00</td></tr>
+<tr><th>Repository</th><td>https://github.com/pamelafox/simple-flask-api-container.git</td></tr><tr><th>Requested ref / checked out</th><td>main / main</td></tr>
+<tr><th>Commit SHA</th><td><code>aaa81eaf827371d68f09051ffbc4d243d6844590</code></td></tr><tr><th>Author / message</th><td>Pamela Fox — Merge pull request #29 from pamelafox/dependabot/pip/flask-3.1.2</td></tr>
+<tr><th>Language</th><td>python</td></tr><tr><th>Lint policy</th><td>warn</td></tr>
+<tr><th>Total duration</th><td>373.738s</td></tr></tbody></table>
+<h3>Stage timings</h3><table><thead><tr><th>Stage</th><th>Status</th><th>Duration</th><th>Details</th></tr></thead><tbody><tr><td>checkout</td><td class='passed'>passed</td><td>4.250s</td><td></td></tr><tr><td>lint</td><td class='passed'>passed</td><td>352.113s</td><td></td></tr><tr><td>test</td><td class='failed'>failed</td><td>16.605s</td><td>Tests failed; publish stage will not run. 
+==================================== ERRORS ====================================
+_ ERROR collecting data/runs/20261129T184309Z-310312f4/repo/tests/api_test.py __
+ImportError while importing test module &#x27;/mnt/e/e-drive/coding/_GITHUB/mini-ci-cd-platform/data/runs/20261129T184309Z-310312f4/repo/tests/api_test.py&#x27;.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/home/sxxrya/.local/share/uv/python/cpython-3.14.2-linux-x86_64-gnu/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/api_test.py:3: in &lt;module&gt;
+    from src.api import create_app
+E   ModuleNotFoundError: No module named &#x27;src.api&#x27;
+=========================== short test summary info ============================
+ERROR tests/api_test.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 6.14s
+</td></tr><tr><td>build</td><td class='skipped'>skipped</td><td>0.000s</td><td>tests failed; fail-fast policy blocks publication</td></tr><tr><td>package</td><td class='skipped'>skipped</td><td>0.000s</td><td>tests failed; fail-fast policy blocks publication</td></tr><tr><td>publish</td><td class='skipped'>skipped</td><td>0.000s</td><td>tests failed; fail-fast policy blocks publication</td></tr><tr><td>report</td><td class='passed'>passed</td><td>0.021s</td><td></td></tr></tbody></table>
+<h3>Lint report</h3><p>Tool: Ruff; errors: 0; warnings: 0. Policy: warn.</p>
+<table><thead><tr><th>File</th><th>Line</th><th>Rule</th><th>Issue</th></tr></thead><tbody><tr><td colspan='4'>No lint findings recorded.</td></tr></tbody></table>
+<h3>Test report</h3><p>Run: 1 | Passed: 0 | Failed: 1 | Skipped: 0</p>
+<h3>Published container image</h3><p>Not published</p>
+<h3>Downloadable artifacts</h3><table><thead><tr><th>Name</th><th>Version</th><th>Size</th><th>SHA-256</th><th>Run ID</th></tr></thead><tbody><tr><td colspan='5'>No downloadable artifacts. A failed run is not published.</td></tr></tbody></table>
+<h3>Environment</h3><table><tbody><tr><td>python</td><td>Python 3.14.2</td></tr><tr><td>git</td><td>git version 2.43.0</td></tr><tr><td>docker</td><td>Docker version 29.9.2, build a82e528</td></tr><tr><td>ruff</td><td>ruff 0.17.6</td></tr></tbody></table>
+<h3>Errors</h3><ul><li><b>test</b>: Tests failed; publish stage will not run. 
+==================================== ERRORS ====================================
+_ ERROR collecting data/runs/20261129T184309Z-310312f4/repo/tests/api_test.py __
+ImportError while importing test module &#x27;/mnt/e/e-drive/coding/_GITHUB/mini-ci-cd-platform/data/runs/20261129T184309Z-310312f4/repo/tests/api_test.py&#x27;.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/home/sxxrya/.local/share/uv/python/cpython-3.14.2-linux-x86_64-gnu/lib/python3.14/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+tests/api_test.py:3: in &lt;module&gt;
+    from src.api import create_app
+E   ModuleNotFoundError: No module named &#x27;src.api&#x27;
+=========================== short test summary info ============================
+ERROR tests/api_test.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 6.14s
+</li></ul><p><a href='/'>Back to run history</a></p></body></html>

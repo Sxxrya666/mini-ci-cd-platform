@@ -1,0 +1,101 @@
+{
+  "artifacts": [],
+  "branch": "main",
+  "commit_author": "Pamela Fox",
+  "commit_message": "Merge pull request #29 from pamelafox/dependabot/pip/flask-3.1.2",
+  "commit_sha": "aaa81eaf827371d68f09051ffbc4d243d6844590",
+  "environment": {
+    "docker": "Docker version 29.9.2, build a82e528",
+    "git": "git version 2.43.0",
+    "python": "Python 3.14.2",
+    "ruff": "ruff 0.17.6"
+  },
+  "errors": [
+    {
+      "message": "Tests failed; publish stage will not run. \n==================================== ERRORS ====================================\n_ ERROR collecting data/runs/20261129T184309Z-310312f4/repo/tests/api_test.py __\nImportError while importing test module '/mnt/e/e-drive/coding/_GITHUB/mini-ci-cd-platform/data/runs/20261129T184309Z-310312f4/repo/tests/api_test.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/home/sxxrya/.local/share/uv/python/cpython-3.14.2-linux-x86_64-gnu/lib/python3.14/importlib/__init__.py:88: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests/api_test.py:3: in <module>\n    from src.api import create_app\nE   ModuleNotFoundError: No module named 'src.api'\n=========================== short test summary info ============================\nERROR tests/api_test.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 6.14s\n",
+      "stage": "test"
+    }
+  ],
+  "image": {},
+  "language": "python",
+  "lint": {
+    "errors": 0,
+    "issues": [],
+    "output": "warning: The top-level linter settings are deprecated in favour of their counterparts in the `lint` section. Please update the following options in `src/pyproject.toml`:\n  - 'select' -> 'lint.select'\n[]",
+    "tool": "Ruff",
+    "warnings": 0
+  },
+  "lint_policy": "warn",
+  "overall_status": "failed",
+  "repo": "simple-flask-api-container",
+  "repo_url": "https://github.com/pamelafox/simple-flask-api-container.git",
+  "requested_ref": "main",
+  "run_id": "20261129T184309Z-310312f4",
+  "stages": [
+    {
+      "details": "",
+      "duration_seconds": 4.25,
+      "ended_at": "2026-11-29T18:43:13+00:00",
+      "name": "checkout",
+      "started_at": "2026-11-29T18:43:09+00:00",
+      "status": "passed"
+    },
+    {
+      "details": "",
+      "duration_seconds": 352.113,
+      "ended_at": "2026-11-29T18:49:18+00:00",
+      "name": "lint",
+      "started_at": "2026-11-29T18:43:13+00:00",
+      "status": "passed"
+    },
+    {
+      "details": "Tests failed; publish stage will not run. \n==================================== ERRORS ====================================\n_ ERROR collecting data/runs/20261129T184309Z-310312f4/repo/tests/api_test.py __\nImportError while importing test module '/mnt/e/e-drive/coding/_GITHUB/mini-ci-cd-platform/data/runs/20261129T184309Z-310312f4/repo/tests/api_test.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/home/sxxrya/.local/share/uv/python/cpython-3.14.2-linux-x86_64-gnu/lib/python3.14/importlib/__init__.py:88: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests/api_test.py:3: in <module>\n    from src.api import create_app\nE   ModuleNotFoundError: No module named 'src.api'\n=========================== short test summary info ============================\nERROR tests/api_test.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 6.14s\n",
+      "duration_seconds": 16.605,
+      "ended_at": "2026-11-29T18:49:36+00:00",
+      "name": "test",
+      "started_at": "2026-11-29T18:49:18+00:00",
+      "status": "failed"
+    },
+    {
+      "details": "tests failed; fail-fast policy blocks publication",
+      "duration_seconds": 0.0,
+      "ended_at": "2026-11-29T18:49:36+00:00",
+      "name": "build",
+      "started_at": "2026-11-29T18:49:36+00:00",
+      "status": "skipped"
+    },
+    {
+      "details": "tests failed; fail-fast policy blocks publication",
+      "duration_seconds": 0.0,
+      "ended_at": "2026-11-29T18:49:36+00:00",
+      "name": "package",
+      "started_at": "2026-11-29T18:49:36+00:00",
+      "status": "skipped"
+    },
+    {
+      "details": "tests failed; fail-fast policy blocks publication",
+      "duration_seconds": 0.0,
+      "ended_at": "2026-11-29T18:49:36+00:00",
+      "name": "publish",
+      "started_at": "2026-11-29T18:49:36+00:00",
+      "status": "skipped"
+    },
+    {
+      "details": "",
+      "duration_seconds": 0.021,
+      "ended_at": "2026-11-29T18:49:37+00:00",
+      "name": "report",
+      "started_at": "2026-11-29T18:49:37+00:00",
+      "status": "passed"
+    }
+  ],
+  "tests": {
+    "failed": 1,
+    "output": "\n==================================== ERRORS ====================================\n_ ERROR collecting data/runs/20261129T184309Z-310312f4/repo/tests/api_test.py __\nImportError while importing test module '/mnt/e/e-drive/coding/_GITHUB/mini-ci-cd-platform/data/runs/20261129T184309Z-310312f4/repo/tests/api_test.py'.\nHint: make sure your test modules/packages have valid Python names.\nTraceback:\n/home/sxxrya/.local/share/uv/python/cpython-3.14.2-linux-x86_64-gnu/lib/python3.14/importlib/__init__.py:88: in import_module\n    return _bootstrap._gcd_import(name[level:], package, level)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntests/api_test.py:3: in <module>\n    from src.api import create_app\nE   ModuleNotFoundError: No module named 'src.api'\n=========================== short test summary info ============================\nERROR tests/api_test.py\n!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!\n1 error in 6.14s\n",
+    "passed": 0,
+    "run": 1,
+    "skipped": 0
+  },
+  "total_duration_seconds": 373.738,
+  "triggered_at": "2026-11-29T18:43:09+00:00"
+}
