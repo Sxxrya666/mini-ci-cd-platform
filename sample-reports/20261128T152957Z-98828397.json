@@ -1,0 +1,125 @@
+{
+  "artifacts": [
+    {
+      "download_url": "/artifacts/simple-flask-api-container-1.0.2-a1c1921294f1-20261128T152957Z-98828397.tar.gz",
+      "name": "simple-flask-api-container-1.0.2-a1c1921294f1-20261128T152957Z-98828397.tar.gz",
+      "run_id": "20261128T152957Z-98828397",
+      "sha256": "637d4f4db1ef0eae95824e0c356927afa907a9290f44fbd6122fc4513d76c699",
+      "size_bytes": 62721,
+      "version": "1.0.2"
+    }
+  ],
+  "branch": "lint-issues",
+  "commit_author": "Sxxrya666",
+  "commit_message": "test: introduce lint issues",
+  "commit_sha": "a1c1921294f12458a52a0d589471e3455eb53a29",
+  "environment": {
+    "docker": "Docker version 29.9.3, build 5457199",
+    "git": "git version 2.55.0.windows.5",
+    "python": "Python 3.14.7",
+    "ruff": "ruff 0.17.6"
+  },
+  "errors": [
+    {
+      "message": "Ruff found 0 issue(s); non-blocking policy=warn",
+      "stage": "lint"
+    }
+  ],
+  "image": {
+    "digests": {
+      "sha-a1c1921294f12458a52a0d589471e3455eb53a29": "sha256:134c09fdb82618a9ac8969f8b225c888ddf8a91c74dbe5bdef562efd4f9321cb",
+      "v1.0.2-a1c1921294f1": "sha256:134c09fdb82618a9ac8969f8b225c888ddf8a91c74dbe5bdef562efd4f9321cb"
+    },
+    "name": "localhost:5000/simple-flask-api-container",
+    "publish_actions": [
+      "sha-a1c1921294f12458a52a0d589471e3455eb53a29 (reused; already present)",
+      "v1.0.2-a1c1921294f1 (reused; already present)"
+    ],
+    "size_bytes": 1626606088,
+    "tags": [
+      "sha-a1c1921294f12458a52a0d589471e3455eb53a29",
+      "v1.0.2-a1c1921294f1"
+    ]
+  },
+  "language": "python",
+  "lint": {
+    "errors": 0,
+    "issues": [],
+    "output": "warning: The top-level linter settings are deprecated in favour of their counterparts in the `lint` section. Please update the following options in `src\\pyproject.toml`:\n  - 'select' -> 'lint.select'\n[\n  {\n    \"cell\": null,\n    \"code\": \"I001\",\n    \"end_location\": {\n      \"column\": 10,\n      \"row\": 1\n    },\n    \"filename\": \"C:\\\\Users\\\\zycus\\\\Documents\\\\SELF-PIPELINE\\\\data\\\\runs\\\\20261128T152957Z-98828397\\\\repo\\\\tests\\\\test_ci_lint.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"import os\\r\\n\\r\\n\\r\\n\",\n          \"end_location\": {\n            \"column\": 1,\n            \"row\": 3\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 1\n          }\n        }\n      ],\n      \"message\": \"Organize imports\"\n    },\n    \"location\": {\n      \"column\": 1,\n      \"row\": 1\n    },\n    \"message\": \"Import block is un-sorted or un-formatted\",\n    \"name\": \"unsorted-imports\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unsorted-imports\"\n  },\n  {\n    \"cell\": null,\n    \"code\": \"F401\",\n    \"end_location\": {\n      \"column\": 10,\n      \"row\": 1\n    },\n    \"filename\": \"C:\\\\Users\\\\zycus\\\\Documents\\\\SELF-PIPELINE\\\\data\\\\runs\\\\20261128T152957Z-98828397\\\\repo\\\\tests\\\\test_ci_lint.py\",\n    \"fix\": {\n      \"applicability\": \"safe\",\n      \"edits\": [\n        {\n          \"content\": \"\",\n          \"end_location\": {\n            \"column\": 1,\n            \"row\": 2\n          },\n          \"location\": {\n            \"column\": 1,\n            \"row\": 1\n          }\n        }\n      ],\n      \"message\": \"Remove unused import: `os`\"\n    },\n    \"location\": {\n      \"column\": 8,\n      \"row\": 1\n    },\n    \"message\": \"`os` imported but unused\",\n    \"name\": \"unused-import\",\n    \"noqa_row\": 1,\n    \"severity\": \"error\",\n    \"url\": \"https://docs.astral.sh/ruff/rules/unused-import\"\n  }\n]",
+    "tool": "Ruff",
+    "warnings": 0
+  },
+  "lint_policy": "warn",
+  "overall_status": "passed",
+  "repo": "simple-flask-api-container",
+  "repo_url": "https://github.com/Sxxrya666/simple-flask-api-container.git",
+  "requested_ref": "lint-issues",
+  "run_id": "20261128T152957Z-98828397",
+  "stages": [
+    {
+      "details": "",
+      "duration_seconds": 4.171,
+      "ended_at": "2026-11-28T15:30:01+00:00",
+      "name": "checkout",
+      "started_at": "2026-11-28T15:29:57+00:00",
+      "status": "passed"
+    },
+    {
+      "details": "Ruff found 0 issue(s); non-blocking policy=warn",
+      "duration_seconds": 46.902,
+      "ended_at": "2026-11-28T15:30:48+00:00",
+      "name": "lint",
+      "started_at": "2026-11-28T15:30:01+00:00",
+      "status": "failed"
+    },
+    {
+      "details": "",
+      "duration_seconds": 1.256,
+      "ended_at": "2026-11-28T15:30:50+00:00",
+      "name": "test",
+      "started_at": "2026-11-28T15:30:48+00:00",
+      "status": "passed"
+    },
+    {
+      "details": "",
+      "duration_seconds": 0.159,
+      "ended_at": "2026-11-28T15:30:50+00:00",
+      "name": "build",
+      "started_at": "2026-11-28T15:30:50+00:00",
+      "status": "passed"
+    },
+    {
+      "details": "",
+      "duration_seconds": 0.026,
+      "ended_at": "2026-11-28T15:30:50+00:00",
+      "name": "package",
+      "started_at": "2026-11-28T15:30:50+00:00",
+      "status": "passed"
+    },
+    {
+      "details": "",
+      "duration_seconds": 2.73,
+      "ended_at": "2026-11-28T15:30:52+00:00",
+      "name": "publish",
+      "started_at": "2026-11-28T15:30:50+00:00",
+      "status": "passed"
+    },
+    {
+      "details": "",
+      "duration_seconds": 0.004,
+      "ended_at": "2026-11-28T15:30:53+00:00",
+      "name": "report",
+      "started_at": "2026-11-28T15:30:53+00:00",
+      "status": "passed"
+    }
+  ],
+  "tests": {
+    "failed": 0,
+    "output": "....                                                                     [100%]\n4 passed in 0.27s\n",
+    "passed": 4,
+    "run": 4,
+    "skipped": 0
+  },
+  "total_duration_seconds": 55.623,
+  "triggered_at": "2026-11-28T15:29:57+00:00"
+}

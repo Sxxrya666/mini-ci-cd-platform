@@ -1,0 +1,14 @@
+services:
+  registry:
+    image: registry:2
+    container_name: mini-ci-registry
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    environment:
+      REGISTRY_STORAGE_DELETE_ENABLED: "false"
+    volumes:
+      - registry-data:/var/lib/registry
+
+volumes:
+  registry-data:
